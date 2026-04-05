@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Task List</h1>
+
+<div class="board">
+
+  <div class="column">
+    <div class="column-header">
+      <span>To Do <span class="count">0</span></span>
+      <button onclick="addTask(this)">+</button>
+    </div>
+    <div class="task-list"></div>
+  </div>
+
+  <div class="column">
+    <div class="column-header">
+      <span>In Progress <span class="count">0</span></span>
+      <button onclick="addTask(this)">+</button>
+    </div>
+    <div class="task-list"></div>
+  </div>
+
+  <div class="column">
+    <div class="column-header">
+      <span>For Review <span class="count">0</span></span>
+      <button onclick="addTask(this)">+</button>
+    </div>
+    <div class="task-list"></div>
+  </div>
+
+  <div class="column" id="done-column">
+    <div class="column-header">
+      <span>Done <span class="count">0</span></span>
+      <button onclick="addTask(this)">+</button>
+    </div>
+    <div class="task-list"></div>
+  </div>
+
+</div>
+
+<div id="successMessage">🎉 Congratulations! You completed your task!</div>
+<script src="script.js"></script>
+</body>
+</html>
